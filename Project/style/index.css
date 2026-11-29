@@ -1,0 +1,582 @@
+body { background-color: #FAF8F5; font-family: Arial; margin: 0;}
+
+img { max-width: 100px; height: auto; }
+
+header {
+  display: flex;
+  gap: 20px;                 /* Cleaner spacing between the logo image and title */
+  align-items: center;
+  background-color: #32231F;
+  padding: 35px 40px;        /* Added a bit more horizontal padding so links aren't glued to the edge */
+  color: #F0EBE1;
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #EDE6D6;
+  text-decoration: none;
+}
+
+.account-menu {
+  position: relative;        /* Anchors the dropdown panel to this wrapper */
+  margin-left: auto;         /* Pushes the entire account button to the far right */
+}
+
+.account-btn {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 50px;
+  height: 50px;
+  max-width: none;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #EDE6D6;
+  transition: filter 0.15s ease;
+}
+
+.account-btn:hover .profile-picture { filter: brightness(1.1); }
+
+/* Facebook-style bottom-right chevron badge */
+.dropdown-badge {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 18px;
+  height: 18px;
+  background-color: #4A352F;
+  color: #fdfdfd;
+  border: 2px solid #32231F;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* Dropdown Panel (Blank Card) */
+.account-dropdown {
+  display: none;             /* Hidden until clicked */
+  position: absolute;
+  top: calc(100% + 12px);    /* Sits 12px below the avatar */
+  right: 0;
+  width: 300px;              /* Facebook-style card width */
+  min-height: 180px;         /* Keeps the blank box visible until you add items */
+  background-color: #2B211E;
+  border: 1px solid #4A352F;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  z-index: 2000;             /* Stays above the sticky sub-header */
+  color: #EDE6D6;
+}
+
+.account-dropdown.open { display: block; }
+
+.sub-header {
+  position: sticky;
+  top: 0;                    /* Sticks when it reaches 0px from the top of the screen */
+  z-index: 1000;             /* Keeps it layered above recipe cards and images */
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  background-color: #4A352F; /* Slightly lighter brown to distinguish from main header */
+  padding: 12px 40px;
+  border-bottom: 1px solid #261B18;
+}
+
+.sub-header a {
+  color: #EDE6D6;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.sub-header a:hover { color: #FFFFFF; }
+
+.intro { max-width: 600px; padding: 40px 20px 20px; }
+
+.tagline {
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #6E655D;
+}
+
+.h1 {
+  margin: 0 0 16px;
+  font-size: 2.5rem;
+  color: #2C2621;
+}
+
+.p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+/* Holds the sidebar on the left and the recipe grid on the right */
+.content-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr; /* 260px fixed sidebar, remaining space for recipes */
+  gap: 20px;
+  padding: 20px;
+  align-items: start; /* Prevents the filter box from stretching to the full height of the grid */
+}
+
+.filter {
+  background-color: #EDE6D6;
+  border-radius: 8px;
+  text-align: left;
+  padding: 20px;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 62px;                      /* Sits 20px below your sticky .sub-header */
+  align-self: start;              /* Essential: prevents grid stretching so sticky can move */
+  max-height: calc(100vh - 82px); /* Fits inside the viewport without cutting off Clear Filters */
+  overflow-y: auto;
+  color: #2C2621;
+}
+
+.filter-group {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #DFD6C3; /* Separates each section cleanly as you add more */
+}
+
+.filter-group:last-of-type {
+  border-bottom: none;
+}
+
+.filter-title {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+  color: #32231F;
+  border-bottom: 1px solid #D5CBB8;
+  padding-bottom: 10px;
+}
+
+.filter-label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin: 0 0 8px;
+  color: #4A352F;
+}
+
+/* Search Bar */
+.filter-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #C8BFA8;
+  border-radius: 6px;
+  background-color: #FAF8F5;
+  font-size: 0.95rem;
+  color: #2C2621;
+}
+
+.filter-search:focus {
+  outline: none;
+  border-color: #4A352F;
+}
+
+/* Single-Column Checkbox Rows */
+.tag-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.15s ease;
+}
+
+.tag-option:hover {
+  background-color: #E2D9C5;
+}
+
+.tag-checkbox {
+  accent-color: #4A352F;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+}
+
+/* Clear Filters Button */
+.clear-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #4A352F;
+  color: #EDE6D6;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.clear-btn:hover {
+  background-color: #32231F;
+}
+
+.no-results {
+  grid-column: 1 / -1; /* Spans across all 3 columns when shown */
+  text-align: center;
+  padding: 40px;
+  color: #6E655D;
+  font-size: 1.1rem;
+}
+
+/* 2-column grid of wide horizontal cards (adjust 380px if you want 1 or 2 columns) */
+.Multi-Column {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 16px;
+}
+
+/* Horizontal Card Layout (Steam-style) */
+.recipe {
+  display: flex;
+  align-items: stretch;
+  background-color: #EDE6D6;
+  border-radius: 8px;
+  overflow: hidden;              /* Keeps the left thumbnail corners cleanly rounded */
+  text-decoration: none;
+  color: #2C2621;
+  min-height: 115px;
+  border: 1px solid #DFD6C3;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.recipe:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(50, 35, 31, 0.12);
+}
+
+/* Left Thumbnail (overrides your global img { max-width: 100px }) */
+.recipe-thumb {
+  width: 130px;
+  max-width: none;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  background-color: #D5CBB8;     /* Placeholder tone if image hasn't loaded yet */
+}
+
+/* Right Content Area (Title + 5 Tags) */
+.recipe-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 16px;
+  text-align: left;
+  min-width: 0;                  /* Allows long titles to truncate cleanly */
+}
+
+.recipe-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #32231F;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;       /* Adds "..." if a recipe name is super long */
+}
+
+/* Tag Pills */
+.recipe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.recipe-tag {
+  background-color: #4A352F;
+  color: #EDE6D6;
+  font-size: 0.78rem;
+  font-weight: bold;
+  padding: 4px 9px;
+  border-radius: 4px;
+  line-height: 1.2;
+}
+
+.recipe-tag-more {
+  background-color: #C8BFA8;
+  color: #32231F;
+}
+/* =========================================================
+   HERO TOP ROW (Intro Left + Popular of All Time Right)
+   ========================================================= */
+.hero-top-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 28px;
+  padding: 28px 40px 12px;
+  align-items: stretch;
+}
+
+.hero-top-grid .intro {
+  padding: 0;
+  margin: 0;
+  max-width: none;
+}
+
+.popular-spotlight {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  background-color: #EDE6D6;
+  border: 2px solid #4A352F;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(50, 35, 31, 0.12);
+}
+
+.popular-left {
+  padding: 20px 24px;
+  border-right: 2px solid #C8BFA8;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.popular-badge {
+  align-self: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #32231F;
+}
+
+.popular-img-box {
+  flex: 1;
+  min-height: 210px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #D5CBB8;
+}
+
+.popular-img-box img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  display: block;
+}
+
+.popular-right {
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.popular-title {
+  margin: 0;
+  font-size: 1.65rem;
+  color: #32231F;
+}
+
+.popular-local {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: #6E655D;
+}
+
+.popular-flag {
+  font-size: 1.6rem;
+  background-color: #FAF8F5;
+  border: 1px solid #C8BFA8;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.popular-desc {
+  margin: 14px 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+  color: #2C2621;
+}
+
+.popular-cta-wrap {
+  margin: auto 0;
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.start-now-btn {
+  display: inline-block;
+  padding: 11px 28px;
+  background-color: #FAF8F5;
+  color: #32231F;
+  border: 2px solid #32231F;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.start-now-btn:hover {
+  background-color: #4A352F;
+  color: #EDE6D6;
+}
+
+.popular-rating {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  color: #32231F;
+}
+
+.popular-rating .stars { color: #D97706; font-size: 1.15rem; }
+.popular-rating .count { color: #6E655D; font-size: 0.88rem; }
+
+/* =========================================================
+   QUICK SAVE BUTTON ON RECIPE CARDS + SUB-HEADER MY LIST
+   ========================================================= */
+.recipe-info {
+  flex: 1;
+}
+
+.recipe-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.card-save-btn {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid #C8BFA8;
+  background-color: #FAF8F5;
+  color: #32231F;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-save-btn:hover { background-color: #E2D9C5; }
+.card-save-btn.saved { background-color: #4A352F; color: #EDE6D6; border-color: #4A352F; }
+
+.saved-list-menu {
+  position: relative;
+  margin-left: auto;
+}
+
+.saved-list-btn {
+  background-color: #32231F;
+  color: #EDE6D6;
+  border: 1px solid #6E5249;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.saved-list-btn:hover { background-color: #261B18; }
+
+.saved-list-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 290px;
+  background-color: #FAF8F5;
+  border: 2px solid #4A352F;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+  z-index: 2500;
+  overflow: hidden;
+  color: #2C2621;
+}
+
+.saved-list-dropdown.open { display: block; }
+
+.saved-list-header {
+  background-color: #4A352F;
+  color: #EDE6D6;
+  padding: 10px 14px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.saved-list-items {
+  max-height: 280px;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.saved-empty {
+  margin: 10px 6px;
+  font-size: 0.85rem;
+  color: #6E655D;
+  text-align: center;
+}
+
+.saved-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background-color: #EDE6D6;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.saved-item-link {
+  color: #32231F !important;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-decoration: none;
+  flex: 1;
+}
+
+.saved-item-link:hover { text-decoration: underline; }
+
+.saved-remove-btn {
+  background: none;
+  border: none;
+  color: #8B261D;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.saved-remove-btn:hover { background-color: rgba(139, 38, 29, 0.15); }
