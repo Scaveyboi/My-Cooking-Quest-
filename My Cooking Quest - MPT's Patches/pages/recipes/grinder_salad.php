@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/grinder_salad.jpg',
-    '../../assets/grinder_salad.jpg',
-    '../../assets/grinder_salad.jpg',
+    '../../assets/grinder_salad/grinder_salad_1.jpg',
+    '../../assets/grinder_salad/grinder_salad_2.jpg',
+    '../../assets/grinder_salad/grinder_salad_3.jpg',
   ],
 
   // Ingredients Checklist

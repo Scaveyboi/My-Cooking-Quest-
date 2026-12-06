@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/one_pot_lasagna.jpg',
-    '../../assets/one_pot_lasagna.jpg',
-    '../../assets/one_pot_lasagna.jpg',
+    '../../assets/one_pot_lasagna/one_pot_lasagna_1.jpg',
+    '../../assets/one_pot_lasagna/one_pot_lasagna_2.jpg',
+    '../../assets/one_pot_lasagna/one_pot_lasagna_3.jpg',
   ],
 
   // Ingredients Checklist

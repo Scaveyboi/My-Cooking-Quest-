@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/mousaka.jpg',
-    '../../assets/mousaka.jpg',
-    '../../assets/mousaka.jpg',
+    '../../assets/mousaka/mousaka_1.jpg',
+    '../../assets/mousaka/mousaka_2.webp',
+    '../../assets/mousaka/mousaka_3.jpg',
   ],
 
   // Ingredients Checklist

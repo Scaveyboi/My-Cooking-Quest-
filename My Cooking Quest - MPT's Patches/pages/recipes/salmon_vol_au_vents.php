@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/salmon_vol_au_vents.jpg',
-    '../../assets/salmon_vol_au_vents.jpg',
-    '../../assets/salmon_vol_au_vents.jpg',
+    '../../assets/salmon_vol_au_vents/salmon_vol_au_vents_1.jpg',
+    '../../assets/salmon_vol_au_vents/salmon_vol_au_vents_2.jpg',
+    '../../assets/salmon_vol_au_vents/salmon_vol_au_vents_3.jpg',
   ],
 
   // Ingredients Checklist

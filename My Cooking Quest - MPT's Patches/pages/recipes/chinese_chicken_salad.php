@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/chinese_chicken_salad.jpg',
-    '../../assets/chinese_chicken_salad.jpg',
-    '../../assets/chinese_chicken_salad.jpg',
+    '../../assets/chinese_chicken_salad/chinese_chicken_salad_1.jpg',
+    '../../assets/chinese_chicken_salad/chinese_chicken_salad_2.jpg',
+    '../../assets/chinese_chicken_salad/chinese_chicken_salad_3.jpg',
   ],
 
   // Ingredients Checklist

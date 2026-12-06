@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/fish_fingers.jpg',
-    '../../assets/fish_fingers.jpg',
-    '../../assets/fish_fingers.jpg',
+    '../../assets/fish_fingers/fish_fingers_1.jpg',
+    '../../assets/fish_fingers/fish_fingers_2.jpg',
+    '../../assets/fish_fingers/fish_fingers_3.jpg',
   ],
 
   // Ingredients Checklist

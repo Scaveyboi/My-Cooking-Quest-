@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/nalesniki_z_serem.jpg',
-    '../../assets/nalesniki_z_serem.jpg',
-    '../../assets/nalesniki_z_serem.jpg',
+    '../../assets/naleśniki _z _serem/naleśniki_z_serem_1.jpg',
+    '../../assets/naleśniki _z _serem/naleśniki_z_serem_2.jpg',
+    '../../assets/naleśniki _z _serem/naleśniki_z_serem_3.jpg',
   ],
 
   // Ingredients Checklist

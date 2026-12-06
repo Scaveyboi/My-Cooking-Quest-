@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/asian_chilli_garlic_prawns.jpg',
-    '../../assets/asian_chilli_garlic_prawns.jpg',
-    '../../assets/asian_chilli_garlic_prawns.jpg',
+    '../../assets/asian_chilli_garlic_prawns/asian_chilli_garlic_prawns_1.jpg',
+    '../../assets/asian_chilli_garlic_prawns/asian_chilli_garlic_prawns_2.jpg',
+    '../../assets/asian_chilli_garlic_prawns/asian_chilli_garlic_prawns_3.jpg',
   ],
 
   // Ingredients Checklist

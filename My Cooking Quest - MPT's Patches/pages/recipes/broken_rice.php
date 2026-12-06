@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/broken_rice.jpg',
-    '../../assets/broken_rice.jpg',
-    '../../assets/broken_rice.jpg',
+    '../../assets/broken_rice/broken_rice_1.jpg',
+    '../../assets/broken_rice/broken_rice_2.jpg',
+    '../../assets/broken_rice/broken_rice_3.jpg',
   ],
 
   // Ingredients Checklist

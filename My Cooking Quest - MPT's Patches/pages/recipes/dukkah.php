@@ -26,9 +26,10 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/dukkah.jpg',
-    '../../assets/dukkah.jpg',
-    '../../assets/dukkah.jpg',
+    '../../assets/dukkah/dukkah_1.jpg',
+    '../../assets/dukkah/dukkah_2.jpg',
+    '../../assets/dukkah/dukkah_3.jpg',
+    '../../assets/dukkah/dukkah_4.png',
   ],
 
   // Ingredients Checklist

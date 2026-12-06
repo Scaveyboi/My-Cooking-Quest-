@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/banh_mi.jpg',
-    '../../assets/banh_mi.jpg',
-    '../../assets/banh_mi.jpg',
+    '../../assets/banh_mi/banh_mi_1.jpg',
+    '../../assets/banh_mi/banh_mi_2.jpg',
+    '../../assets/banh_mi/banh_mi_3.jpg',
   ],
 
   // Ingredients Checklist

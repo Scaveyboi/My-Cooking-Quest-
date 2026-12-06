@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/lamb_tagine.jpg',
-    '../../assets/lamb_tagine.jpg',
-    '../../assets/lamb_tagine.jpg',
+    '../../assets/lamb_tagine/lamb_tagine_1.jpg',
+    '../../assets/lamb_tagine/lamb_tagine_2.jpg',
+    '../../assets/lamb_tagine/lamb_tagine_3.jpg',
   ],
 
   // Ingredients Checklist

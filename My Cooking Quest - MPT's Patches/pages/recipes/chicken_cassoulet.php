@@ -26,9 +26,10 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/chicken_cassoulet.jpg',
-    '../../assets/chicken_cassoulet.jpg',
-    '../../assets/chicken_cassoulet.jpg',
+    '../../assets/chicken_cassoulet/chicken_cassoulet_1.jpg',
+    '../../assets/chicken_cassoulet/chicken_cassoulet_2.jpg',
+    '../../assets/chicken_cassoulet/chicken_cassoulet_3.jpg',
+    '../../assets/chicken_cassoulet/chicken_cassoulet_4.png',
   ],
 
   // Ingredients Checklist

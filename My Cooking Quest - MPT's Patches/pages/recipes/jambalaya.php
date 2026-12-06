@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/jambalaya.jpg',
-    '../../assets/jambalaya.jpg',
-    '../../assets/jambalaya.jpg',
+    '../../assets/jambalaya/jambalaya_1.jpg',
+    '../../assets/jambalaya/jambalaya_2.jpg',
+    '../../assets/jambalaya/jambalaya_3.jpg',
   ],
 
   // Ingredients Checklist

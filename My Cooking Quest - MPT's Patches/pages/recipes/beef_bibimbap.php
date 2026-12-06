@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/beef_bibimbap.jpg',
-    '../../assets/beef_bibimbap.jpg',
-    '../../assets/beef_bibimbap.jpg',
+    '../../assets/beef_bibimbap/beef_bibimbap_1.jpg',
+    '../../assets/beef_bibimbap/beef_bibimbap_2.jpg',
+    '../../assets/beef_bibimbap/beef_bibimbap_3.jpg',
   ],
 
   // Ingredients Checklist

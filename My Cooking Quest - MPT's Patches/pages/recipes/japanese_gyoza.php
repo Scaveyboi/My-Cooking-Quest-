@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/japanese_gyoza.jpg',
-    '../../assets/japanese_gyoza.jpg',
-    '../../assets/japanese_gyoza.jpg',
+    '../../assets/japanese_gyoza_dumpling/japanese_gyoza_dumpling_1.jpg',
+    '../../assets/japanese_gyoza_dumpling/japanese_gyoza_dumpling_2.jpg',
+    '../../assets/japanese_gyoza_dumpling/japanese_gyoza_dumpling_3.jpg',
   ],
 
   // Ingredients Checklist

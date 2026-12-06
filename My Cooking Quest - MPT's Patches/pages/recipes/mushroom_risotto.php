@@ -26,9 +26,10 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/mushroom_risotto.jpg',
-    '../../assets/mushroom_risotto.jpg',
-    '../../assets/mushroom_risotto.jpg',
+    '../../assets/mushroom_risotto/mushroom_risotto_1.jpg',
+    '../../assets/mushroom_risotto/mushroom_risotto_2.jpg',
+    '../../assets/mushroom_risotto/mushroom_risotto_3.jpg',
+    '../../assets/mushroom_risotto/mushroom_risotto_4.png',
   ],
 
   // Ingredients Checklist

@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/blackened_chicken.jpg',
-    '../../assets/blackened_chicken.jpg',
-    '../../assets/blackened_chicken.jpg',
+    '../../assets/blackened_chicken/blackened_chicken_1.jpg',
+    '../../assets/blackened_chicken/blackened_chicken_2.jpg',
+    '../../assets/blackened_chicken/blackened_chicken_3.jpg',
   ],
 
   // Ingredients Checklist

@@ -26,9 +26,10 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/honey_glazed_pork_chops_with_broccolini.jpg',
-    '../../assets/honey_glazed_pork_chops_with_broccolini.jpg',
-    '../../assets/honey_glazed_pork_chops_with_broccolini.jpg',
+    '../../assets/honey_glazed_pork_chops_with_broccolini/honey_glazed_pork_chops_with_broccolini_1.jpg',
+    '../../assets/honey_glazed_pork_chops_with_broccolini/honey_glazed_pork_chops_with_broccolini_2.jpg',
+    '../../assets/honey_glazed_pork_chops_with_broccolini/honey_glazed_pork_chops_with_broccolini_3.jpg',
+    '../../assets/honey_glazed_pork_chops_with_broccolini/honey_glazed_pork_chops_with_broccolini_4.png',
   ],
 
   // Ingredients Checklist

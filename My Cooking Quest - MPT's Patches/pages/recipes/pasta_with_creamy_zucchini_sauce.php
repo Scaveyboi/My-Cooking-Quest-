@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/pasta_with_creamy_zucchini_sauce.jpg',
-    '../../assets/pasta_with_creamy_zucchini_sauce.jpg',
-    '../../assets/pasta_with_creamy_zucchini_sauce.jpg',
+    '../../assets/pasta_with_creamy_zucchini_sauce/pasta_with_creamy_zucchini_sauce_1.jpg',
+    '../../assets/pasta_with_creamy_zucchini_sauce/pasta_with_creamy_zucchini_sauce_2.jpg',
+    '../../assets/pasta_with_creamy_zucchini_sauce/pasta_with_creamy_zucchini_sauce_3.jpg',
   ],
 
   // Ingredients Checklist

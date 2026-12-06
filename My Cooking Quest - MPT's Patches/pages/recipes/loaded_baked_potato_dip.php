@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/loaded_baked_potato_dip.jpg',
-    '../../assets/loaded_baked_potato_dip.jpg',
-    '../../assets/loaded_baked_potato_dip.jpg',
+    '../../assets/loaded_baked_potato_dip/loaded_baked_potato_dip_1.jpg',
+    '../../assets/loaded_baked_potato_dip/loaded_baked_potato_dip_2.jpg',
+    '../../assets/loaded_baked_potato_dip/loaded_baked_potato_dip_3.jpg',
   ],
 
   // Ingredients Checklist

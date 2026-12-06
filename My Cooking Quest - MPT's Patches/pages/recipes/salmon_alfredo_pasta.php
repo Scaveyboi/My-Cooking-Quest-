@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/salmon_alfredo_pasta.jpg',
-    '../../assets/salmon_alfredo_pasta.jpg',
-    '../../assets/salmon_alfredo_pasta.jpg',
+    '../../assets/salmon_alfredo_pasta/salmon_alfredo_pasta_1.jpg',
+    '../../assets/salmon_alfredo_pasta/salmon_alfredo_pasta_2.jpg',
+    '../../assets/salmon_alfredo_pasta/salmon_alfredo_pasta_3.jpg',
   ],
 
   // Ingredients Checklist

@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/smoked_salmon_appetizer_bites.jpg',
-    '../../assets/smoked_salmon_appetizer_bites.jpg',
-    '../../assets/smoked_salmon_appetizer_bites.jpg',
+    '../../assets/smoked_salmon_appetizer_bites/smoked_salmon_appetizer_bites_1.jpg',
+    '../../assets/smoked_salmon_appetizer_bites/smoked_salmon_appetizer_bites_2.jpg',
+    '../../assets/smoked_salmon_appetizer_bites/smoked_salmon_appetizer_bites_3.jpg',
   ],
 
   // Ingredients Checklist

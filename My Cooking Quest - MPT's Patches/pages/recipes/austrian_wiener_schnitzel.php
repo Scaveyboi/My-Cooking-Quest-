@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/austrian_wiener_schnitzel.jpg',
-    '../../assets/austrian_wiener_schnitzel.jpg',
-    '../../assets/austrian_wiener_schnitzel.jpg',
+    '../../assets/austrian_wiener_schnitzel/austrian_wiener_schnitzel_1.jpg',
+    '../../assets/austrian_wiener_schnitzel/austrian_wiener_schnitzel_2.jpg',
+    '../../assets/austrian_wiener_schnitzel/austrian_wiener_schnitzel_3.jpg',
   ],
 
   // Ingredients Checklist

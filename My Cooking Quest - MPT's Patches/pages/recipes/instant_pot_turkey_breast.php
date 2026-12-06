@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/instant_pot_turkey_breast.jpg',
-    '../../assets/instant_pot_turkey_breast.jpg',
-    '../../assets/instant_pot_turkey_breast.jpg',
+    '../../assets/instant_pot_turkey_breast_recipe/instant_pot_turkey_breast_recipe_1.jpg',
+    '../../assets/instant_pot_turkey_breast_recipe/instant_pot_turkey_breast_recipe_2.jpg',
+    '../../assets/instant_pot_turkey_breast_recipe/instant_pot_turkey_breast_recipe_3.jpg',
   ],
 
   // Ingredients Checklist

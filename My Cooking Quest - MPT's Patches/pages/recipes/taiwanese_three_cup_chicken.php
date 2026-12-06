@@ -26,9 +26,10 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/taiwanese_three_cup_chicken.jpg',
-    '../../assets/taiwanese_three_cup_chicken.jpg',
-    '../../assets/taiwanese_three_cup_chicken.jpg',
+    '../../assets/taiwanese_three_cup_chicken/taiwanese_three_cup_chicken_1.jpg',
+    '../../assets/taiwanese_three_cup_chicken/taiwanese_three_cup_chicken_2.jpg',
+    '../../assets/taiwanese_three_cup_chicken/taiwanese_three_cup_chicken_3.jpg',
+    '../../assets/taiwanese_three_cup_chicken/taiwanese_three_cup_chicken_4.png',
   ],
 
   // Ingredients Checklist

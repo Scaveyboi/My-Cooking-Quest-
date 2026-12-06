@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/thai_fried_rice.jpg',
-    '../../assets/thai_fried_rice.jpg',
-    '../../assets/thai_fried_rice.jpg',
+    '../../assets/thai_fried_rice/thai_fried_rice_1.jpg',
+    '../../assets/thai_fried_rice/thai_fried_rice_2.jpg',
+    '../../assets/thai_fried_rice/thai_fried_rice_3.jpg',
   ],
 
   // Ingredients Checklist

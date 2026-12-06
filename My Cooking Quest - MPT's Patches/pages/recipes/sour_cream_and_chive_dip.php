@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/sour_cream_and_chive_dip.jpg',
-    '../../assets/sour_cream_and_chive_dip.jpg',
-    '../../assets/sour_cream_and_chive_dip.jpg',
+    '../../assets/sour_cream_and_chive_dip/sour_cream_and_chive_dip_1.jpg',
+    '../../assets/sour_cream_and_chive_dip/sour_cream_and_chive_dip_2.jpg',
+    '../../assets/sour_cream_and_chive_dip/sour_cream_and_chive_dip_3.jpg',
   ],
 
   // Ingredients Checklist

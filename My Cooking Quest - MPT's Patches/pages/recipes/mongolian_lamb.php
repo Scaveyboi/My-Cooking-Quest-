@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/mongolian_lamb.jpg',
-    '../../assets/mongolian_lamb.jpg',
-    '../../assets/mongolian_lamb.jpg',
+    '../../assets/mongolian_lamb/mongolian_lamb_1.jpg',
+    '../../assets/mongolian_lamb/mongolian_lamb_2.jpg',
+    '../../assets/mongolian_lamb/mongolian_lamb_3.jpg',
   ],
 
   // Ingredients Checklist

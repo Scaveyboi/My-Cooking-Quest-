@@ -26,9 +26,9 @@ $recipe_data = [
 
   // Gallery Pictures (first image loads as the big selected picture)
   'images'      => [
-    '../../assets/garlic_parmesan_chicken_skewers.jpg',
-    '../../assets/garlic_parmesan_chicken_skewers.jpg',
-    '../../assets/garlic_parmesan_chicken_skewers.jpg',
+    '../../assets/garlic_parmesan_chicken_skewers/garlic_parmesan_chicken_skewers_1.jpg',
+    '../../assets/garlic_parmesan_chicken_skewers/garlic_parmesan_chicken_skewers_2.jpg',
+    '../../assets/garlic_parmesan_chicken_skewers/garlic_parmesan_chicken_skewers_3.jpg',
   ],
 
   // Ingredients Checklist
